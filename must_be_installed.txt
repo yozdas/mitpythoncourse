@@ -1,0 +1,4 @@
+requirements.txt
+
+To have HQ videos (MUST)
+winget install ffmpeg

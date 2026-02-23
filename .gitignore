@@ -1,0 +1,6 @@
+courses/
+env/
+venv/
+.venv/
+.env    
+ffmpeg/
